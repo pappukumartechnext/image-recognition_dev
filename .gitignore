@@ -1,0 +1,5 @@
+employee_images/
+attendance.csv
+__pycache__/
+.env
+*.pyc
