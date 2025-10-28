@@ -5,3 +5,5 @@ python-multipart
 numpy
 opencv-python
 face_recognition
+requests
+python-dotenv
